@@ -11,7 +11,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff6a2b"/><stop offset="1" stop-color="#ffa070"/></linearGradient></defs>
 <rect x=".5" y=".5" width="849" height="271" rx="14" fill="#0d1117" stroke="#30363d"/>
 <text x="40" y="62" class="n">42</text><text x="40" y="82" class="s">contribuições em 12 meses</text>
-<text x="240" y="62" class="n">9</text><text x="240" y="82" class="s">dias ativos</text>
+<text x="240" y="62" class="n">8</text><text x="240" y="82" class="s">dias ativos</text>
 <text x="560" y="62" class="t" style="font-weight:600">Linguagens</text>
 <text x="560" y="82" class="s">repositórios públicos</text>
 <rect class="b" style="animation-delay:0ms" x="40" y="229" width="24" height="3" rx="5" fill="url(#g)"/>
